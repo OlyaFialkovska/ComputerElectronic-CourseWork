@@ -1,3 +1,5 @@
+https://national-technical-university-of-ukraine-igor-sikorsky.365.altium.com/designs/22DF8632-E0D7-4464-B1E2-B5E6CBC59222?_auth=VUR8lDS5fAWToXhGUX6wf%2bdqnMLQNalluBOMJsLJlvZwZ5RIxG98zQ5viVT0xwH77v5HUBhhp5PV7btr1EBjQ5F0%2b5%2b8EEKMawPBf5BGcMpgISoLy%2fUcskJpZlhTn0iQu1zxQbt%2bkAxJ6Oq4DQ13mA%3d%3d&OpenedFrom=AD
+
 Завдання на курсову роботу
 Спроєктувати схему і друковану плату шини SPI, що містить перелічені нижче елементи.
 
@@ -30,3 +32,4 @@ A1=0,21; A2=0,24; B1=0,1; B2=-0,26. Напруга Z диференційною 
 При побудові описаних вище схем використовувати мікросхеми у корпусах типу PDIP (DIP), а при відсутності в базі Manufacturer Part Search компонента у такому корпусі, взяти найбільш подібний до нього.
 
 Елементи індикації і перемикачі розташувати вздовж нижнього краю плати, перші три роз’єми – біля верхнього, а четвертий – біля правого краю плати.
+
